@@ -1,6 +1,6 @@
 # Voxa
 
-**Separa voz e instrumental, divide a música em 4 faixas e baixa do YouTube, direto no seu PC.**
+**Separa voz e instrumental, muda o tom, acha os acordes e muito mais, direto no seu PC.**
 Criado por **Haruki Dezune**.
 
 ## ⬇️ Baixar
@@ -19,12 +19,21 @@ Isso aparece com programas novos que ainda não são muito baixados. Clique em *
 
 - **Separar:** voz e instrumental com IA, em segundos (Rápida ou Máxima)
 - **4 faixas:** voz, bateria, baixo e outros
-- **Baixar do YouTube:** música (MP3) ou vídeo (MP4), sem separar
+- **Mudar tom e velocidade:** sobe ou desce o tom e acelera ou desacelera sem mudar o tom
+- **Converter:** MP3, WAV, FLAC, M4A e OGG, e tira o áudio de vídeos
+- **Achar os acordes:** mostra o acorde da hora com o desenho no violão ou no piano
+- **Limpar a voz** (Pro): tira ruído de fundo, eco e respiração
+- **Baixar do YouTube:** música (MP3) ou vídeo (MP4), para conteúdo que você tem direito de baixar
 - **Cortar trecho:** separa só o pedaço da música que você quiser
-- Aceita MP3, WAV, FLAC, M4A, vídeos e links do YouTube (5 por mês no grátis, sem limite no Voxa Pro)
 - Mostra o **BPM** e o **tom** da música
-- Salva em MP3, WAV ou FLAC
+
+Seus áudios são processados no seu próprio PC: nada é enviado para os nossos servidores.
 
 ## Ajuda
 
-Fale com a nossa equipe pelo Discord: **harukidezune**, ou pela aba **Suporte** dentro do Voxa.
+Fale com a nossa equipe pela aba **Suporte** dentro do Voxa ou pelo Discord: **harukidezune**.
+
+## Termos e privacidade
+
+- [Termos de Uso](TERMOS.md)
+- [Política de Privacidade](PRIVACIDADE.md)
